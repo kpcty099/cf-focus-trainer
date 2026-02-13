@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "CF Focus Trainer",
+  "version": "1.0.0",
+  "description": "Elite minimalist performance tool for deep work.",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background/worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "CF Focus Trainer"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "content_scripts": []
+}

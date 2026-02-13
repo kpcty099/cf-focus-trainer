@@ -1,0 +1,72 @@
+.options-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+.elite-input {
+    background: transparent;
+    border: 1px solid var(--dim-color);
+    color: var(--text-color);
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    width: 60%;
+    margin-right: 10px;
+}
+
+.elite-input:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+.small {
+    padding: 10px 15px;
+    font-size: 0.8rem;
+    margin-bottom: 0;
+}
+
+.blocklist {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+    text-align: left;
+    border: 1px solid var(--dim-color);
+    padding: 10px;
+    min-height: 100px;
+}
+
+.blocklist-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid #222;
+}
+
+.blocklist-item:last-child {
+    border-bottom: none;
+}
+
+.domain-name {
+    font-family: 'Courier New', Courier, monospace;
+    color: var(--accent-color);
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.delete-btn:hover {
+    color: #ff4444;
+}
+
+#status-msg {
+    height: 20px;
+    margin-top: 10px;
+    color: var(--accent-color);
+    font-size: 0.9rem;
+}
